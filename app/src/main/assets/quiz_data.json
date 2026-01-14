@@ -1,0 +1,19 @@
+{
+  "meta": { "title": "Kotlin Quiz", "pass_score": 70 },
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What does 'val' mean in Kotlin?",
+      "options": ["Mutable variable", "Immutable variable", "Function definition"],
+      "correct_index": 1,
+      "explanation": "val is for read-only (immutable) references."
+    },
+    {
+       "id": "q2",
+       "text": "Which collection is immutable by default?",
+       "options": ["ArrayList", "List", "MutableList"],
+       "correct_index": 1,
+       "explanation": "List in Kotlin is read-only interface."
+    }
+  ]
+}
